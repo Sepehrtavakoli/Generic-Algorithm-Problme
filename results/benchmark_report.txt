@@ -1,0 +1,15 @@
+WATER AND CONCRETE - GA BENCHMARK
+=============================================
+Trials: 100
+GA successes: 100
+GA failures: 0
+GA success rate: 100.00%
+Optimal GA solutions: 89
+Optimality rate among successes: 89.00%
+Mean successful cost ratio: 1.0202012963256983
+Mean GA runtime: 0.017747 seconds
+Mean A* runtime: 0.000451 seconds
+Mean A* expanded nodes: 16.45
+
+Failed GA runs have no valid solution cost ratio.
+Therefore, the all-trial mean ratio is undefined if failures exist.

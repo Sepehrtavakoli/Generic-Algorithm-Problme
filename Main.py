@@ -1,5 +1,4 @@
-
-from water_concrete import random_state, show_state
+from water_concrete import random_state, show
 from search_algorithms import a_star
 from genetic_algorithm import run_genetic_algorithm
 from benchmark import run_benchmark
@@ -13,7 +12,7 @@ def main():
     initial_state = random_state(seed=3)
 
     print("\nInitial State:")
-    show_state(initial_state)
+    show(initial_state)
 
     print("\nRunning A*...")
 
@@ -42,4 +41,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    run_benchmark(
+        num_trials=100,
+        pop_size=100,
+        chromosome_length=40,
+        generations=250
+    )
